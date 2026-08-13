@@ -16,7 +16,7 @@
 - DTOs
 - Application Exceptions
 
-### Infrastructure
+### Core.Infrastructure
 **Purpose:** External concerns and persistence
 - DbContext & Migrations
 - Repository Implementations
@@ -50,7 +50,7 @@ Core.Application/Features/MyFeature/Command/MyCommandHandler.cs
 # 6. Implement repository in Infrastructure
 Infrastructure/Persistence/Repositories/MyRepository.cs
 
-# 7. Register in IoC (Infrastructure/Extensions/ServiceCollectionExtensions.cs)
+# 7. Register in IoC (Core.Infrastructure/Extensions/ServiceCollectionExtensions.cs)
 services.AddScoped<IMyRepository, MyRepository>();
 
 # 8. Use in Blazor Component
@@ -120,7 +120,7 @@ Core.Application/
         ├─ GetUserQuery.cs
         └─ GetUserQueryHandler.cs
 
-Infrastructure/
+Core.Infrastructure/
   └─ Persistence/
      ├─ UserRepository.cs
      └─ ApplicationDbContext.cs

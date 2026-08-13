@@ -107,7 +107,7 @@ BlazorBaseTemplate/
 │   └── Extensions/
 │       └── ServiceCollectionExtensions.cs
 │
-├── Infrastructure/                   (External concerns)
+├── Core.Infrastructure/              (External concerns)
 │   ├── Persistence/
 │   │   ├── ApplicationDbContext.cs
 │   │   ├── UnitOfWork.cs

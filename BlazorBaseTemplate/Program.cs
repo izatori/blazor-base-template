@@ -1,6 +1,6 @@
 using BlazorBaseTemplate.Components;
 using Core.Application.Extensions;
-using Infrastructure.Extensions;
+using Core.Infrastructure.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
 

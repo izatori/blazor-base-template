@@ -1,6 +1,6 @@
 using Core.Domain.Abstractions;
 
-namespace Infrastructure.Persistence;
+namespace Core.Infrastructure.Persistence;
 
 /// <summary>
 /// Unit of Work implementation using Entity Framework Core.

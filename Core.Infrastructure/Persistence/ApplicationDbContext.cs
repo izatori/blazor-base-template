@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Core.Domain.Entities;
 
-namespace Infrastructure.Persistence;
+namespace Core.Infrastructure.Persistence;
 
 /// <summary>
 /// Application DbContext for Entity Framework Core.

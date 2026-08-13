@@ -36,7 +36,7 @@ This project follows a strict layered DDD architecture with enforced dependencie
 - `IMediator` - Central dispatcher for commands/queries
 - Command/Query Handlers - Orchestrate domain and infrastructure operations
 
-### Infrastructure Layer
+### Core.Infrastructure Layer
 **Purpose:** External concerns - data access, external services, third-party integrations
 - **Persistence/** - Database implementations, repositories, UnitOfWork
 - **External/** - External service integrations (APIs, messaging, etc.)
@@ -91,7 +91,7 @@ public record CreateUserCommand(string Name, string Email) : ICommand<Guid>;
 public class CreateUserCommandHandler : ICommandHandler<CreateUserCommand, Guid>
 {
     private readonly IUserRepository _userRepository;
-    private readonly IUnitOfWork _unitOfWork;
+    private readonly Core.Domain.Abstractions.IUnitOfWork _unitOfWork;
 
     public async Task<Guid> HandleAsync(CreateUserCommand command, CancellationToken cancellationToken)
     {

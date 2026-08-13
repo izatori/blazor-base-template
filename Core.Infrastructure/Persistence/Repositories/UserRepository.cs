@@ -3,7 +3,7 @@ using Core.Domain.Entities;
 using Core.Domain.Repositories;
 using Microsoft.EntityFrameworkCore;
 
-namespace Infrastructure.Persistence.Repositories;
+namespace Core.Infrastructure.Persistence.Repositories;
 
 /// <summary>
 /// Repository implementation for User aggregate root.

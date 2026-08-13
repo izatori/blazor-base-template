@@ -1,11 +1,11 @@
 using Core.Domain.Abstractions;
 using Core.Domain.Repositories;
-using Infrastructure.Persistence;
-using Infrastructure.Persistence.Repositories;
+using Core.Infrastructure.Persistence;
+using Core.Infrastructure.Persistence.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace Infrastructure.Extensions;
+namespace Core.Infrastructure.Extensions;
 
 /// <summary>
 /// Extension methods for setting up infrastructure services.
