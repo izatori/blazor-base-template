@@ -1,7 +1,9 @@
 using Core.Domain.Abstractions;
 using Core.Domain.Repositories;
+using Core.Domain.Services;
 using Core.Infrastructure.Persistence;
 using Core.Infrastructure.Persistence.Repositories;
+using Core.Infrastructure.Services;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
@@ -29,6 +31,10 @@ public static class ServiceCollectionExtensions
         // Register Unit of Work
         services.AddScoped<IUnitOfWork, UnitOfWork>();
 
+        // Register domain services
+        services.AddScoped<IUserDomainService, UserDomainService>();
+        services.AddScoped<IEmailDomainService, EmailDomainService>();
+
         return services;
     }
 
@@ -54,6 +60,10 @@ public static class ServiceCollectionExtensions
 
         // Register Unit of Work
         services.AddScoped<IUnitOfWork, UnitOfWork>();
+
+        // Register domain services
+        services.AddScoped<IUserDomainService, UserDomainService>();
+        services.AddScoped<IEmailDomainService, EmailDomainService>();
 
         return services;
     }
